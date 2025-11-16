@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>مشاهدة - owaxTube</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" defer src="watch.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="logo">owaxTube</h1>
+    <div class="right-controls">
+      <button onclick="location.href='index.html'" class="btn">الرئيسية</button>
+      <button onclick="location.href='login.html'" class="btn">تسجيل</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="video-section" class="card">
+      <!-- يعمرها watch.js -->
+    </section>
+
+    <section id="comments-section" class="card">
+      <h3>التعليقات</h3>
+      <div id="comments-list"></div>
+      <textarea id="comment-input" placeholder="أضف تعليق..."></textarea>
+      <button id="comment-btn" class="btn">نشر التعليق</button>
+    </section>
+  </main>
+</body>
+</html>

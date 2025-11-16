@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>رفع فيديو - owaxTube</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" defer src="upload.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="logo">owaxTube</h1>
+    <div class="right-controls">
+      <button onclick="location.href='index.html'" class="btn">الرئيسية</button>
+      <button onclick="location.href='login.html'" class="btn">تسجيل</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>رفع فيديو جديد</h2>
+      <input id="title" placeholder="عنوان الفيديو" />
+      <textarea id="description" placeholder="وصف (اختياري)"></textarea>
+      <input id="file" type="file" accept="video/*" />
+      <button id="upload-btn" class="btn">رفع</button>
+      <p id="status"></p>
+    </section>
+  </main>
+</body>
+</html>

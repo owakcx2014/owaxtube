@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>owaxTube - الرئيسية</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" defer src="main.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="logo">owaxTube</h1>
+    <div class="right-controls">
+      <button id="theme-toggle" class="btn">تبديل الثيم</button>
+      <button id="login-btn" class="btn">تسجيل / دخول</button>
+      <button id="upload-btn" class="btn">رفع فيديو</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="videos-grid" class="grid"></section>
+  </main>
+
+  <script>
+    // navigation helpers
+    document.getElementById('login-btn').onclick = () => location.href = 'login.html';
+    document.getElementById('upload-btn').onclick = () => location.href = 'upload.html';
+  </script>
+</body>
+</html>
